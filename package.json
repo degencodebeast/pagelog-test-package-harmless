@@ -1,6 +1,6 @@
 {
   "name": "pagelog-test-package-harmless",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "description": "Pagelog test package, harmless",
   "repository": {
     "type": "git",
