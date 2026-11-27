@@ -1,0 +1,15 @@
+{
+  "name": "pagelog-test-package-harmless",
+  "version": "1.0.0",
+  "description": "Pagelog test package, harmless",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/degencodebeast/pagelog-test-package-harmless.git"
+  },
+  "main": "index.js",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "README.md"
+  ]
+}
